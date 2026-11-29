@@ -14,3 +14,9 @@
 جلب البيانات لأول مرة بيحتاج إنترنت. تقدر تعلّم الأفلام اللي اتفرجت عليها، تضيف أفلام للمفضلة، وتشغّل أفلامك في VLC لو موجود أو في المشغّل الافتراضي في ويندوز.
 
 لو عندك ملاحظة على النسخة التجريبية، اكتبها في [Issues](https://github.com/A7MAD17400/aflamak/issues).
+
+## تنبيه ويندوز عند التثبيت
+
+المثبّت الحالي غير موقّع رقميًا. ويندوز ممكن يعرض **Windows protected your PC** أو **Unknown publisher** لو الملف لسه جديد على SmartScreen أو ويندوز ما قدرش يتحقّق من الناشر. [شرح Microsoft لتنبيهات SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
+
+استخدم رابط التحميل الرسمي فوق. لو **Windows Security** عرض اسم تهديد أو قال إن الملف اتعزل، ما تشغّلوش وبلّغنا بنص الرسالة في [Issues](https://github.com/A7MAD17400/aflamak/issues).

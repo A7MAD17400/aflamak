@@ -1,39 +1,150 @@
+# Aflamak
+
+**[العربي ↓](#أفلامك)**
+
+**Your movies folder, turned into a real library.** Aflamak is a free Windows app for people who keep their films on their PC. Point it at a messy downloads folder and it recognizes every film, brings in posters, info and ratings, sorts the files into clean folders, and helps you decide what to watch tonight. In English or Arabic.
+
+![Aflamak library](screenshots/en-library.png)
+
+## Why you'll like it
+
+- **It knows your films.** Even from names like `Dune.2021.1080p.WEB-DL.DDP5.1-CMRG.mkv`, it finds the right film and year, then adds the poster, genres, runtime, synopsis and rating. TV episodes, samples and extras are skipped.
+- **It tidies up for you.** Films are sorted into folders such as Arabic, Anime, Animation, Indian, Korean & Asian, Plays and English & World, with clean names like `Inception (2010)`. You see the full plan first, nothing moves until you say so, and every move can be undone. Folders left empty are cleaned up; your files are never deleted.
+- **Letterboxd ratings** for your films, kept up to date for new releases, with IMDb as a backup.
+- **Pick something fast.** Filter by genre, language, year, length and stars, or let **Tonight** suggest a film that fits the time you have.
+- **Continue watching** with VLC: pick up right where you stopped.
+- **Subtitles** next to your films just work. Add your free OpenSubtitles key in Settings to search and download more.
+- **Watch on another device** on the same Wi-Fi: share a film and its subtitles from the film page.
+- **Your own lists and smart lists**, library **stats**, a **duplicates** finder and **backup**.
+- **English and Arabic** interface, with a short tour on first launch.
+
+## Screenshots
+
+| Film details | Filters and stars |
+|---|---|
+| ![Film details](screenshots/en-film.png) | ![Filters](screenshots/en-filters.png) |
+
+| Settings | Stats |
+|---|---|
+| ![Settings](screenshots/en-settings.png) | ![Stats](screenshots/en-stats.png) |
+
+![First-run tour](screenshots/en-tour.png)
+
+## Download
+
+### [⬇ Download Aflamak for Windows (64-bit)](https://github.com/A7MAD17400/aflamak/releases/latest/download/Aflamak-Setup-Windows-x64.exe)
+
+1. Run the installer and choose English or Arabic.
+2. Click **Choose your films folder** and pick the folder where your films are.
+3. Keep **organize** on to tidy the files (you will see a preview first), or turn it off to just browse your folder as it is.
+
+> The installer isn't code-signed yet, so Windows may show "Windows protected your PC" or "Unknown publisher". Click **More info**, then **Run anyway**. Only download it from this page. If Windows Security names a threat or quarantines the file, don't run it, and tell us in [Issues](https://github.com/A7MAD17400/aflamak/issues).
+
+**Updating:** close Aflamak completely (also from the tray next to the clock) and install the new version over it. Your library and settings stay. The app can tell you when a new version is out: **Check for updates** in the sidebar.
+
+## Requirements
+
+- Windows 10 or 11, 64-bit.
+- [VLC](https://www.videolan.org/vlc/) is recommended: it makes subtitles and continue-watching work best.
+
+## Privacy
+
+Your library, lists, watch progress and settings stay on your PC. Your OpenSubtitles key, if you add one, is stored encrypted on your computer. Aflamak only goes online to look up films (info, posters, ratings, subtitles) and to check for updates. No account, no tracking.
+
+## Credits
+
+- Letterboxd ratings: a public dataset by Titouan Mokrani ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)), plus ratings for new releases from [Letterboxd](https://letterboxd.com).
+- Film info from IMDb and Cinemeta, extra details from Wikidata.
+- Subtitles via [OpenSubtitles](https://www.opensubtitles.com).
+
+## FAQ
+
+**Will it move or delete my files?** It only moves films after you approve the plan, and every move can be undone from the Activity log. It never deletes your files. Empty folders left after sorting are removed, and duplicates go to the Recycle Bin only if you ask.
+
+**A film was recognized wrongly.** Open it and pick the right match from the suggestions.
+
+**A film is in the wrong folder.** Right-click it and choose **Move to another section**. Its subtitles move with it.
+
+**Can I just browse without sorting?** Yes. Turn organize off when you add your folder.
+
+**Where is my data?** In your Windows user folder (AppData). Uninstalling keeps it, so reinstalling brings everything back.
+
+**Found a bug or have an idea?** [Open an issue](https://github.com/A7MAD17400/aflamak/issues/new), or use **Report a problem** in the app.
+
+---
+
+<div dir="rtl">
+
 # أفلامك
 
-برنامج عربي لويندوز يجمع أفلامك الموجودة على جهازك في مكتبة واحدة. اختار فولدر أفلامك، والبرنامج بيجيب البوسترات وبيانات الأفلام المتاحة تلقائيًا.
+**فولدر أفلامك، بقى مكتبة بجد.** أفلامك برنامج مجاني لويندوز، معمول للناس اللي بتحتفظ بأفلامها على الكمبيوتر. بتختار فولدر الأفلام حتى لو متلخبط، والبرنامج بيتعرّف على كل فيلم، ويجيب البوستر والمعلومات والتقييم، ويرتّب الملفات في فولدرات نضيفة، ويساعدك تختار هتتفرج على إيه الليلة. بالعربي أو بالإنجليزي.
 
-[حمّل أحدث نسخة لويندوز 64 بت](https://github.com/A7MAD17400/aflamak/releases/latest/download/Aflamak-Setup-Windows-x64.exe)
+![مكتبة أفلامك](screenshots/ar-library.png)
 
-## أول تشغيل
+## هتحبه ليه
 
-1. نزّل المثبّت وافتحه.
-2. افتح أفلامك واضغط **اختار فولدر أفلامك**.
-3. سيب خيار الترتيب مفعّل لو حابب ترتّب الأفلام والترجمات جوّه نفس الفولدر، أو الغِه لو حابب تتصفح المكتبة بترتيبها الحالي.
-4. ابحث في أفلامك أو فلترها بالنوع واللغة والسنة. اضغط على أي فيلم عشان تشوف تفاصيله أو تشغّله.
+- **بيعرف أفلامك.** حتى لو اسم الملف زي `Dune.2021.1080p.WEB-DL.DDP5.1-CMRG.mkv`، بيلاقي الفيلم والسنة الصح، ويضيف البوستر والنوع والمدة والقصة والتقييم. وحلقات المسلسلات وملفات الـ sample والإضافات بيتجاهلها.
+- **بيرتّب لك.** الأفلام بتتقسم في فولدرات زي عربي، أنمي، أنيميشن، هندي، كوري وآسيوي، مسرحيات، وإنجليزي وعالمي، وبأسامي نضيفة زي `Inception (2010)`. بتشوف الخطة كلها الأول، ومفيش حاجة بتتحرك إلا لما توافق، وأي نقل تقدر ترجّعه. والفولدرات اللي بتفضى بتتشال، وملفاتك عمرها ما بتتمسح.
+- **الأفلام العربي بأساميها العربي** في البرنامج وعلى الهارد، والبحث بيلاقيها بالعربي أو الإنجليزي.
+- **تقييمات Letterboxd** لأفلامك، وبتتحدث للأفلام الجديدة، و IMDb لو مفيش.
+- **اختار بسرعة.** فلتر بالنوع واللغة والسنة والمدة والنجوم، أو خلّي **سهرة الليلة** تقترح عليك فيلم على قد الوقت اللي معاك.
+- **استكمل** مع VLC: كمّل الفيلم من مكان ما وقفت.
+- **الترجمة:** ملفات الترجمة اللي جنب الفيلم بتشتغل على طول، ولو ضفت مفتاح OpenSubtitles المجاني في الإعدادات تقدر تدوّر وتنزّل ترجمات تانية، والعربي الأول لو حابب.
+- **اتفرج على جهاز تاني** على نفس الواي فاي: شارك الفيلم وترجمته من صفحة الفيلم.
+- **قوايمك وقوايم ذكية** بتملا نفسها، و**إحصائيات** عن مكتبتك، و**المتكرر**، و**نسخة احتياطية**.
+- واجهة **عربي وإنجليزي**، وجولة قصيرة أول ما تفتحه.
 
-جلب البيانات لأول مرة بيحتاج إنترنت. تقدر تعلّم الأفلام اللي اتفرجت عليها، تضيف أفلام للمفضلة، وتشغّل أفلامك في VLC لو موجود أو في المشغّل الافتراضي في ويندوز.
+## صور من البرنامج
 
-لو عندك ملاحظة على النسخة التجريبية، اكتبها في [Issues](https://github.com/A7MAD17400/aflamak/issues).
+| صفحة الفيلم | الفلاتر والنجوم |
+|---|---|
+| ![صفحة الفيلم](screenshots/ar-film.png) | ![الفلاتر](screenshots/ar-filters.png) |
 
-## تنبيه ويندوز عند التثبيت
+| الإعدادات | الإحصائيات |
+|---|---|
+| ![الإعدادات](screenshots/ar-settings.png) | ![الإحصائيات](screenshots/ar-stats.png) |
 
-المثبّت الحالي غير موقّع رقميًا. ويندوز ممكن يعرض **Windows protected your PC** أو **Unknown publisher** لو الملف لسه جديد على SmartScreen أو ويندوز ما قدرش يتحقّق من الناشر. [شرح Microsoft لتنبيهات SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
+![الجولة الأولى](screenshots/ar-tour.png)
 
-استخدم رابط التحميل الرسمي فوق. لو **Windows Security** عرض اسم تهديد أو قال إن الملف اتعزل، ما تشغّلوش وبلّغنا بنص الرسالة في [Issues](https://github.com/A7MAD17400/aflamak/issues).
+## التحميل
 
+### [⬇ حمّل أفلامك لويندوز (64 بت)](https://github.com/A7MAD17400/aflamak/releases/latest/download/Aflamak-Setup-Windows-x64.exe)
 
-## تحديث أفلامك
+1. شغّل المثبّت واختار عربي أو إنجليزي.
+2. دوس **اختار فولدر أفلامك** واختار الفولدر اللي فيه أفلامك.
+3. سيب **الترتيب** شغال لو عايز ملفاتك تترتّب، أو اقفله لو عايز تتصفح الفولدر زي ما هو.
 
-لو عندك **1.12.6**، نزّل التحديث الأول من رابط أحدث نسخة فوق. بعد تثبيت **1.12.31** هتلاقي زر **ابحث عن تحديث** في البرنامج.
+> المثبّت لسه مش موقّع رقميًا، فممكن ويندوز يقولك "Windows protected your PC" أو "Unknown publisher". دوس **More info** وبعدين **Run anyway**. ونزّله من الصفحة دي بس. ولو **Windows Security** كتب اسم فيروس أو عزل الملف، ما تشغّلوش، وابعتلنا الرسالة في [Issues](https://github.com/A7MAD17400/aflamak/issues).
 
-1. افتح **ابحث عن تحديث** من آخر القائمة الجانبية. تقدر كمان تنزّل المثبّت من رابط أحدث نسخة فوق.
-2. بعد التنزيل، اقفل أفلامك وشغّل المثبّت الجديد في نفس مكان التثبيت.
-3. افتح أفلامك تاني. على نفس حساب ويندوز، إعداداتك ومصادر مكتبتك بتفضل متاحة.
+**التحديث:** اقفل أفلامك خالص (حتى من جنب الساعة) وسطّب النسخة الجديدة فوقه، ومكتبتك وإعداداتك هتفضل زي ما هي. والبرنامج بيقولك لو فيه نسخة جديدة من **ابحث عن تحديث** في القايمة.
 
-## إدارة الأفلام والترجمات
+## المطلوب
 
-- لو فيلم موجود في قسم غلط، دوس كليك يمين واختار **انقل لقسم تاني**. الفيلم وترجماته بيتنقلوا جوّه نفس المكتبة. تقدر ترجع النقل من **سجل العمليات**.
-- زر **حدّث المكتبة** بيحاول يجيب البوسترات الناقصة ويصحّح الأقسام لما بيانات الفيلم تكون كافية.
-- من تفاصيل الفيلم، افتح **شارك على جهاز تاني** عشان تعرض أو تنزّل الفيلم وترجمته على نفس الواي فاي. سيب أفلامك مفتوح أثناء المشاركة.
-- ملفات الترجمة الموجودة جنب الفيلم بتشتغل من غير مفتاح. البحث والتنزيل من OpenSubtitles اختياري وبيستخدم مفتاحك الشخصي المسجّل في إعدادات البرنامج.
-- رابط **My socials** موجود في **مواقع هتفيدك** وتقدر تخفيه من هناك.
+- ويندوز 10 أو 11، 64 بت.
+- يُفضّل تنزّل [VLC](https://www.videolan.org/vlc/)، معاه الترجمة والاستكمال بيشتغلوا أحسن.
+
+## الخصوصية
+
+مكتبتك وقوايمك ومكان ما وقفت في كل فيلم وإعداداتك، كلها بتفضل على جهازك. ومفتاح OpenSubtitles لو ضفته بيتحفظ متشفّر على جهازك. البرنامج بيدخل على النت بس عشان يجيب بيانات الأفلام (المعلومات والبوسترات والتقييمات والترجمة) ويشوف لو فيه تحديث. من غير حسابات ومن غير تتبّع.
+
+## المصادر
+
+- تقييمات Letterboxd: بيانات منشورة من Titouan Mokrani ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/))، وتقييمات الأفلام الجديدة من [Letterboxd](https://letterboxd.com).
+- معلومات الأفلام من IMDb و Cinemeta، وتفاصيل إضافية والأسامي العربي من Wikidata.
+- الترجمة من [OpenSubtitles](https://www.opensubtitles.com).
+
+## أسئلة شائعة
+
+**هيحرّك أو يمسح ملفاتي؟** مبيحرّكش أي فيلم إلا لما توافق على الخطة، وأي نقل تقدر ترجّعه من سجل العمليات. ومبيمسحش ملفاتك أبدًا. الفولدرات اللي بتفضى بعد الترتيب بس هي اللي بتتشال، والمتكرر بيروح سلة المهملات لو انت طلبت ده بس.
+
+**فيلم اتعرّف غلط.** افتحه واختار الفيلم الصح من الاقتراحات.
+
+**فيلم في فولدر غلط.** دوس عليه كليك يمين واختار **انقل لقسم تاني**، وترجماته هتتنقل معاه.
+
+**أقدر أتصفح من غير ترتيب؟** أيوه، اقفل الترتيب وانت بتضيف الفولدر.
+
+**بياناتي فين؟** في فولدر المستخدم بتاعك على ويندوز (AppData). لو شلت البرنامج بتفضل موجودة، ولما تسطّبه تاني كل حاجة بترجع.
+
+**لقيت مشكلة أو عندك فكرة؟** [ابعتها هنا](https://github.com/A7MAD17400/aflamak/issues/new)، أو من **بلّغ عن مشكلة** جوه البرنامج.
+
+</div>

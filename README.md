@@ -1,6 +1,6 @@
 # Aflamak
 
-**[العربي ↓](#أفلامك)**
+**[🌐 aflamak.github.io](https://aflamak.github.io)** · **[العربي ↓](#أفلامك)**
 
 **Your movies folder, turned into a real library.** Aflamak is a free Windows app for people who keep their films on their PC. Point it at a messy downloads folder and it recognizes every film, brings in posters, info and ratings, sorts the files into clean folders, and helps you decide what to watch tonight. In English or Arabic.
 
@@ -28,7 +28,9 @@
 |---|---|
 | ![Settings](screenshots/en-settings.png) | ![Stats](screenshots/en-stats.png) |
 
-![First-run tour](screenshots/en-tour.png)
+| Right-click for quick actions | First-run tour |
+|---|---|
+| ![Right-click menu](screenshots/en-context.png) | ![First-run tour](screenshots/en-tour.png) |
 
 ## Download
 
@@ -77,6 +79,8 @@ Your library, lists, watch progress and settings stay on your PC. Your OpenSubti
 
 # أفلامك
 
+🌐 **الموقع:** [aflamak.github.io](https://aflamak.github.io/?lang=ar)
+
 **فولدر أفلامك، بقى مكتبة بجد.** أفلامك برنامج مجاني لويندوز، معمول للناس اللي بتحتفظ بأفلامها على الكمبيوتر. بتختار فولدر الأفلام حتى لو متلخبط، والبرنامج بيتعرّف على كل فيلم، ويجيب البوستر والمعلومات والتقييم، ويرتّب الملفات في فولدرات نضيفة، ويساعدك تختار هتتفرج على إيه الليلة. بالعربي أو بالإنجليزي.
 
 ![مكتبة أفلامك](screenshots/ar-library.png)
@@ -104,7 +108,9 @@ Your library, lists, watch progress and settings stay on your PC. Your OpenSubti
 |---|---|
 | ![الإعدادات](screenshots/ar-settings.png) | ![الإحصائيات](screenshots/ar-stats.png) |
 
-![الجولة الأولى](screenshots/ar-tour.png)
+| كليك يمين للأوامر السريعة | الجولة الأولى |
+|---|---|
+| ![قايمة الكليك يمين](screenshots/ar-context.png) | ![الجولة الأولى](screenshots/ar-tour.png) |
 
 ## التحميل
 

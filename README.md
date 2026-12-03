@@ -6,7 +6,7 @@
 
 ![Aflamak library](screenshots/en-library.png)
 
-## Why you'll like it
+## What it does
 
 - **It knows your films.** Even from names like `Dune.2021.1080p.WEB-DL.DDP5.1-CMRG.mkv`, it finds the right film and year, then adds the poster, genres, runtime, synopsis and rating. TV episodes, samples and extras are skipped.
 - **It tidies up for you.** Films are sorted into folders such as Arabic, Anime, Animation, Indian, Korean & Asian, Plays and English & World, with clean names like `Inception (2010)`. You see the full plan first, nothing moves until you say so, and every move can be undone. Folders left empty are cleaned up; your files are never deleted.
@@ -42,7 +42,7 @@
 
 > The installer isn't code-signed yet, so Windows may show "Windows protected your PC" or "Unknown publisher". Click **More info**, then **Run anyway**. Only download it from this page. If Windows Security names a threat or quarantines the file, don't run it, and tell us in [Issues](https://github.com/A7MAD17400/aflamak/issues).
 
-**Updating:** close Aflamak completely (also from the tray next to the clock) and install the new version over it. Your library and settings stay. The app can tell you when a new version is out: **Check for updates** in the sidebar.
+**Updating:** Aflamak updates itself. It downloads new versions in the background and asks you to restart. On version 1.21 or older, install the new version over it once. Your library and settings stay.
 
 ## Requirements
 
@@ -85,7 +85,7 @@ Your library, lists, watch progress and settings stay on your PC. Your OpenSubti
 
 ![مكتبة أفلامك](screenshots/ar-library.png)
 
-## هتحبه ليه
+## بيعمل إيه
 
 - **بيعرف أفلامك.** حتى لو اسم الملف زي `Dune.2021.1080p.WEB-DL.DDP5.1-CMRG.mkv`، بيلاقي الفيلم والسنة الصح، ويضيف البوستر والنوع والمدة والقصة والتقييم. وحلقات المسلسلات وملفات الـ sample والإضافات بيتجاهلها.
 - **بيرتّب لك.** الأفلام بتتقسم في فولدرات زي عربي، أنمي، أنيميشن، هندي، كوري وآسيوي، مسرحيات، وإنجليزي وعالمي، وبأسامي نضيفة زي `Inception (2010)`. بتشوف الخطة كلها الأول، ومفيش حاجة بتتحرك إلا لما توافق، وأي نقل تقدر ترجّعه. والفولدرات اللي بتفضى بتتشال، وملفاتك عمرها ما بتتمسح.
@@ -122,7 +122,7 @@ Your library, lists, watch progress and settings stay on your PC. Your OpenSubti
 
 > المثبّت لسه مش موقّع رقميًا، فممكن ويندوز يقولك "Windows protected your PC" أو "Unknown publisher". دوس **More info** وبعدين **Run anyway**. ونزّله من الصفحة دي بس. ولو **Windows Security** كتب اسم فيروس أو عزل الملف، ما تشغّلوش، وابعتلنا الرسالة في [Issues](https://github.com/A7MAD17400/aflamak/issues).
 
-**التحديث:** اقفل أفلامك خالص (حتى من جنب الساعة) وسطّب النسخة الجديدة فوقه، ومكتبتك وإعداداتك هتفضل زي ما هي. والبرنامج بيقولك لو فيه نسخة جديدة من **ابحث عن تحديث** في القايمة.
+**التحديث:** أفلامك بيحدّث نفسه، بينزّل النسخة الجديدة في الخلفية ويطلب منك تعيد تشغيله. ولو نسختك 1.21 أو أقدم، سطّب النسخة الجديدة فوقها مرة واحدة. ومكتبتك وإعداداتك بتفضل زي ما هي.
 
 ## المطلوب
 
